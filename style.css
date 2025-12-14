@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+@property --deggery {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes degchange {
+  from {
+    --deggery: 0deg;
+  }
+  to {
+    --deggery: 360deg;
+  }
+}
+
+.container {
+  padding: 30px 60px 30px 60px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 100px 300px 1fr;
+  grid-template-rows: 350px 350px;
+  background: radial-gradient(circle at 30% 20%, #2b3a55, #0d1117);
+  color: azure;
+}
+
+.nav-bar {
+  grid-row: 1/3;
+  grid-column: 1/2;
+  padding: 20px;
+  font-size: 2rem;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.top-box,
+.menu,
+.logo,
+.bottom-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.top-box {
+  gap: 20px;
+}
+.logo,
+.bottom-box {
+  gap: 10px;
+}
+.menu {
+  gap: 40px;
+}
+.bottom-box > img {
+  height: 50px;
+  width: 50px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+.logo h6 {
+  font-size: 15px;
+}
+.menu a {
+  text-decoration: none;
+  color: inherit;
+}
+.grid-degine {
+  border-radius: 20px;
+  background: linear-gradient(rgb(43, 38, 38)) padding-box,
+    conic-gradient(from var(--deggery), black, rgb(20, 213, 247), black)
+      border-box;
+  border: 0 solid rgba(0, 0, 0, 0);
+}
+
+.grid-degine:hover,
+.box2:hover {
+  border: 5px solid rgba(0, 0, 0, 0);
+  animation: degchange 2s;
+  animation-play-state: paused;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  transition: all 0.3s linear;
+  animation-play-state: running;
+  box-shadow: 0 0 10px rgb(20, 213, 247);
+}
+.box2 {
+  border-radius: 20px;
+  background: linear-gradient(blueviolet) padding-box,
+    conic-gradient(from var(--deggery), black, rgb(20, 213, 247), black)
+      border-box;
+  border: 0 solid rgba(0, 0, 0, 0);
+}
+.box1 {
+  padding: 20px;
+  position: relative;
+}
+.box1 .search {
+  font-size: 1.5rem;
+  padding: 10px;
+  font-weight: 700;
+  position: absolute;
+  top: 3%;
+  right: 10%;
+}
+.weather-mode,
+.weather-location,
+.weather-date,
+.Weather-pic {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
+.weather-mode {
+  margin-bottom: 20px;
+}
+.Weather-pic img {
+  height: 60px;
+}
+
+.box2 {
+  position: relative;
+}
+.d3 {
+  position: absolute;
+  object-fit: cover;
+}
+.box3,
+.box4 {
+  padding: 20px;
+}
+.box3 h1,
+.box4 h1 {
+  padding-bottom: 10px;
+}
+.inner::-webkit-scrollbar {
+  display: none;
+}
+
+table {
+  border-spacing: 5px;
+  width: 100%;
+  text-align: center;
+}
+
+.box3 th,
+.box4 th {
+  border-bottom: 1px dotted honeydew;
+  padding: 10px 0 10px 0;
+}
+.inner {
+  height: 100%;
+  width: 100%;
+  overflow-y: scroll;
+}
+table th {
+  background: rgba(255, 255, 255, 0.05);
+  font-weight: 600;
+}
+
+table tr:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+#city {
+  height: 40px;
+  width: 100%;
+  border-radius: 20px;
+  padding: 10px;
+}
+

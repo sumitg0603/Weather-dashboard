@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather-Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
+  </head>
+  <body>
+    <main class="container">
+      <nav class="nav-bar grid-degine">
+        <div class="top-box">
+          <div class="logo">
+            <i class="ri-mist-line"></i>
+            
+            <h6>Weather</h6>
+          </div>
+          <div class="menu">
+            <a href="#"><i class="ri-home-4-line"></i></a
+            ><a href="#"><i class="ri-map-pin-line"></i></a
+            ><a href="#"><i class="ri-earth-line"></i></a
+            ><a href="#"><i class="ri-settings-2-line"></i></a>
+          </div>
+        </div>
+        <div class="bottom-box">
+          <i class="ri-notification-2-line"></i>
+          <img
+            src="https://plus.unsplash.com/premium_photo-1689551670902-19b441a6afde?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+            sizes=""
+            srcset=""
+          />
+        </div>
+      </nav>
+      <div class="box1 ani grid-degine">
+       
+        <form id="weatherForm">
+         <div class="input-text"></div>
+         <input type="text" name="city" id="city" />
+         <button type="submit"> <div class="search"><i class="ri-search-line"></i>
+        </div></button>
+       </form>
+        <div class="Weather-pic">
+          <!-- <img
+            src="https://www.gstatic.com/weather/conditions/v1/svg/sunny_light.svg"
+            alt=""
+            srcset=""
+          /> -->
+          
+         
+        </div>
+        <div class="weather-mode">
+          <i class="ri-cloud-line"></i>
+          <h5 class="condition">Stream Clouds</h5>
+        </div>
+        <hr />
+        <div class="weather-location">
+          <i class="ri-map-pin-line"></i>
+          <h5 class="loct-name">Bhopal</h5>
+        </div>
+        <div class="weather-date">
+          <i class="ri-calendar-line"></i>
+          <h5 class="last_updated">12/12/25</h5>
+        </div>
+      </div>
+      <div class="box2">
+        <spline-viewer
+          class="d3"
+          url="https://prod.spline.design/ToKdhcIqn5wOro8r/scene.splinecode"
+        ></spline-viewer>
+      </div>
+      <div class="box3 grid-degine">
+        <div class="inner">
+          <h1>Every Time</h1>
+          <hr />
+          <table>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="box4 grid-degine">
+        <div class="inner">
+          <h1>Next Some Days...</h1>
+          <hr />
+          <table>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+    <script
+      type="module"
+      src="https://unpkg.com/@splinetool/viewer@1.12.16/build/spline-viewer.js"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
